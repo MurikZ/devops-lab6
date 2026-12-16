@@ -1,6 +1,6 @@
 module example.com/lab6
 
-go 1.27.3
+go 1.21
 
 require (
 	github.com/go-kit/kit v0.13.0
